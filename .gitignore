@@ -1,0 +1,6 @@
+records/*
+!records/README.md
+.DS_Store
+__pycache__/
+*.pyc
+01_depth_pid/sim
